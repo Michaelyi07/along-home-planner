@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-28T20:20:04.478224+08:00",
+  "node": "v22.23.1",
+  "checks": {
+    "root": [
+      "ABC",
+      "ABC",
+      true
+    ],
+    "initial": [
+      "路程冲突 5 分钟",
+      "路程冲突 5 分钟",
+      true
+    ],
+    "map": [
+      true,
+      true,
+      true
+    ],
+    "block": [
+      true,
+      true,
+      true
+    ],
+    "boundary": [
+      "准时",
+      "准时",
+      true
+    ],
+    "early": [
+      "余 5 分钟",
+      "余 5 分钟",
+      true
+    ],
+    "drop": [
+      "ACB",
+      "ACB",
+      true
+    ],
+    "sync": [
+      true,
+      true,
+      true
+    ],
+    "back": [
+      "ABC",
+      "ABC",
+      true
+    ],
+    "back-time": [
+      "余 5 分钟",
+      "余 5 分钟",
+      true
+    ],
+    "undo-time": [
+      "准时",
+      "准时",
+      true
+    ],
+    "undo-all": [
+      "路程冲突 5 分钟",
+      "路程冲突 5 分钟",
+      true
+    ],
+    "pin": [
+      "C",
+      "C",
+      true
+    ],
+    "card": [
+      "#148b72",
+      "#148b72",
+      true
+    ],
+    "empty": [
+      "10:40",
+      "10:40",
+      true
+    ],
+    "error": [
+      true,
+      true,
+      true
+    ],
+    "keyboard": [
+      "10:50",
+      "10:50",
+      true
+    ],
+    "empty-direct-save": [
+      0,
+      0,
+      true
+    ],
+    "invalid-note": [
+      true,
+      true,
+      true
+    ],
+    "save": [
+      "已确认",
+      "已确认",
+      true
+    ],
+    "reload": [
+      "余 5 分钟",
+      "余 5 分钟",
+      true
+    ],
+    "button": [
+      "BAC",
+      "BAC",
+      true
+    ],
+    "restore": [
+      "ABC",
+      "ABC",
+      true
+    ],
+    "none": [
+      0,
+      0,
+      true
+    ],
+    "filter": [
+      2,
+      2,
+      true
+    ],
+    "duplicate": [
+      true,
+      true,
+      true
+    ],
+    "add": [
+      "ABCD",
+      "ABCD",
+      true
+    ],
+    "meeting-block": [
+      true,
+      true,
+      true
+    ],
+    "recommend": [
+      "全程可达",
+      "全程可达",
+      true
+    ],
+    "opt-legs": [
+      "40 分钟",
+      "40 分钟",
+      true
+    ],
+    "impossible": [
+      true,
+      true,
+      true
+    ],
+    "empty-plan": [
+      "未安排",
+      "未安排",
+      true
+    ],
+    "guard": [
+      true,
+      true,
+      true
+    ],
+    "mobile": [
+      390,
+      390,
+      true
+    ],
+    "mobile-order": [
+      true,
+      true,
+      true
+    ],
+    "file-open": [
+      true,
+      true,
+      true
+    ],
+    "external": [
+      [],
+      [],
+      true
+    ],
+    "console": [
+      [],
+      [],
+      true
+    ]
+  },
+  "errors": [],
+  "external": [],
+  "chromium": "159.0.8154.113"
+}
